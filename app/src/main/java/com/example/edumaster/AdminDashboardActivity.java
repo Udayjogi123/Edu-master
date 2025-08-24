@@ -32,7 +32,7 @@ public class AdminDashboardActivity extends AppCompatActivity {
         // Initialize Supabase client
         supabase = SupabaseClientBuilder.create(
                 "YOUR_SUPABASE_URL",
-                "YOUR_SUPABASE_API_KEY"
+                "YOUR_SUP ABASE_API_KEY"
         );
         supabaseStorage = supabase.storage;
         supabaseRealtime = supabase.realtime;
