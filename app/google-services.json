@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "937189778301",
+    "project_id": "edu-master-1d235",
+    "storage_bucket": "edu-master-1d235.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:937189778301:android:b8fa1e9f950d311088a214",
+        "android_client_info": {
+          "package_name": "com.example.edumaster"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC47hEovN5273x6k76u3pAQS4z8nXoST58"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
